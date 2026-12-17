@@ -254,9 +254,9 @@
             display-name = "Media";
             bindings = <
 &none  &bootloader  &to 0     &to 1     &to 0       &none  &rgb_ug RGB_TOG  &u_rgb_eff    &u_rgb_hui    &u_rgb_sai    &u_rgb_bri   &none
-&none  &kp LCTRL    &kp LALT  &kp LGUI  &kp LSHIFT  &none  &u_ep_tog        &kp C_PREV    &kp C_VOL_DN  &kp C_VOL_DN  &kp C_NEXT   &none
+&none  &kp LCTRL    &kp LALT  &kp LGUI  &kp LSHIFT  &none  &u_ep_tog        &kp C_PREV    &kp C_VOL_DN  &kp C_VOL_UP  &kp C_NEXT   &none
 &none  &none        &none     &to 9     &to 6       &none  &out OUT_TOG     &u_bt_sel_0   &u_bt_sel_1   &u_bt_sel_2   &u_bt_sel_3  &none
-                              &none     &none       &none  &kp C_STOP       &kp RS(C_PP)  &kp C_MUTE
+                              &none     &none       &none  &kp C_STOP       &kp C_PP      &kp C_MUTE
             >;
         };
 
